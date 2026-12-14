@@ -51,18 +51,6 @@ https://github.com/user-attachments/assets/724c6a05-2e86-4b2a-af7a-17296f565f3b
 </tr>
 <tr>
   <td colspan="2" align="center">
-    <img src="https://github.com/user-attachments/assets/e32b26e7-4434-4a70-8c81-69d5f24b3ac1" width="100%" alt="Stitch turntable. Original SH on the left, fixed point light on the right."><br>
-    <strong>Stitch</strong> · Fur around the eyes<br>
-    <sub><a href="docs/demo/stitch-source.gif">Original GIF</a> · <a href="docs/demo/stitch-fixed.gif">Relit GIF</a></sub>
-  </td>
-  <td align="center">
-
-https://github.com/user-attachments/assets/e17f884c-dc22-4237-8283-55cc85534282
-
-  </td>
-</tr>
-<tr>
-  <td colspan="2" align="center">
     <img src="https://github.com/user-attachments/assets/79721319-516e-4c17-a5c0-e10f2ba0efc1" width="100%" alt="Red Panda Plush turntable. Original SH on the left, fixed point light on the right."><br>
     <strong>Red Panda Plush</strong> · Muzzle and fur<br>
     <sub><a href="docs/demo/red-panda-source.gif">Original GIF</a> · <a href="docs/demo/red-panda-fixed.gif">Relit GIF</a></sub>
@@ -182,11 +170,10 @@ The tests generate their own particles. They check projection and shading, volum
 
 The linked scans are from the SuperSplat downloadable collection. We changed the camera paths and lighting for these renders. The Red Panda Plush adaptations retain the [CC BY-NC-SA 4.0][byncsa] license. Source PLY files are not distributed here.
 
-| Scan | Creator | License or capture |
+| Scan | Creator | License |
 | :--- | :--- | :--- |
 | [Footwear 02](https://superspl.at/scene/3657aa30) | Christoph SCHINDELAR | [CC BY 4.0][by] |
 | [Casual 01](https://superspl.at/scene/c297db17) | Christoph SCHINDELAR | [CC BY 4.0][by] |
-| Stitch | QjaYo | iPhone 16 · 180 views |
 | [Red Panda Plush](https://superspl.at/scene/9134385f) | Ryan Van de Vreken | [CC BY-NC-SA 4.0][byncsa] |
 | [Housefly](https://superspl.at/scene/37c13067) | macroscans | [CC BY 4.0][by] |
 | [Carder Bee](https://superspl.at/scene/4a6133a8) | macroscans | [CC BY 4.0][by] |
