@@ -120,12 +120,29 @@ https://github.com/user-attachments/assets/868664d6-ba81-43fe-b31c-bee321c14b2e
 
 ## How relighting works
 
+Each GIF starts with the same **single Gaussian**. The camera and point light stay fixed while one parameter changes.
+
+<table align="center">
+<tr>
+  <td width="33%"><img src="docs/demo/single-roughness.gif" width="100%" alt="Roughness sweeps from 0.30 to 0.80. A sharp white highlight spreads across the blue splat."></td>
+  <td width="33%"><img src="docs/demo/single-variance.gif" width="100%" alt="Horizontal variance sweeps from 0.25 to 2.25 times its initial value. The splat changes width and the highlight moves."></td>
+  <td width="33%"><img src="docs/demo/single-base-color.gif" width="100%" alt="The base color cycles through different hues. The white reflection stays in place."></td>
+</tr>
+<tr valign="top">
+  <td>Higher <strong>roughness</strong> makes the highlight broader and dimmer.</td>
+  <td>Increasing <strong>X variance</strong> widens the splat. Its surface normals change, shifting the highlight.</td>
+  <td>The <strong>base color</strong> tints the diffuse reflection. The specular reflection keeps the light’s color.</td>
+</tr>
+</table>
+
+<sub>Point light 6 · Ambient 0.6 · F₀ 0.025 · Peak opacity 0.94 · Initial roughness 0.35 · Initial color #1C678A (sRGB)</sub>
+
 1. **Read the Gaussians.** [asset.py](splatlab/asset.py) converts the constant SH term to RGB with `0.5 + 0.28209479 × f_dc`, clamps it and converts sRGB to linear color. This estimates base color. Shadows and highlights from the capture can remain, especially under directional lighting.
 2. **Find the surface normal for each pixel.** [renderer.py](splatlab/renderer.py) uses [gsplat](https://github.com/nerfstudio-project/gsplat) to project Gaussians and sort candidates by center depth within each tile. The [CUDA kernel](splatlab/csrc/ellipsoid.cu) intersects each camera ray with the candidates’ 3.35σ ellipsoids. At a hit $x$, the surface normal is proportional to $\Sigma^{-1}(x-\mu)$. We call shading each splat with these per-pixel normals **Ellipsoid Shading**.
 3. **Estimate shadows.** [shadows.py](splatlab/shadows.py) integrates a voxelized density field along light rays. All pixels of one Gaussian share a visibility value per light sample. [lighting.py](splatlab/lighting.py) represents each downward-facing panel with eight samples. Emission falls off with the cosine of the angle from straight down.
 4. **Shade and composite.** The kernel combines diffuse and GGX specular reflection, then composites the splats front to back using their projected alpha. All Gaussians share the same roughness (default 0.8) and dielectric F₀ (default 0.025). Ambient approximates indirect light. There is no multi-bounce transport.
 
-The demos use this shading approach with custom framing, light indicators and close-ups. The CLI renders individual shots without the overlays or cuts and leaves the source PLY unchanged.
+The object and room videos use custom framing, light indicators and close-ups. The CLI renders individual shots without overlays or cuts and leaves the source PLY unchanged.
 
 ## Run
 
