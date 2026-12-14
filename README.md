@@ -1,8 +1,7 @@
 <h1 align="center">3DGS Lab</h1>
 
 <p align="center">
-  Relight pretrained 3D Gaussian splats directly from a PLY, without retraining.<br>
-  <sub>Ellipsoid shading · Point and area lights · Optional MPM deformation</sub>
+  Relight pretrained 3D Gaussian splats directly from a PLY using Ellipsoid Shading, without retraining.
 </p>
 
 <p align="center">
@@ -21,17 +20,13 @@ Each GIF pairs two views of the same 2-second turntable, synchronized frame by f
 
 <table align="center">
 <tr>
-  <th width="26%">Original · SH</th>
-  <th width="26%">Relit · Ellipsoid</th>
-  <th width="48%">Moving light · 1080p60</th>
+  <th width="27%">Original · SH</th>
+  <th width="27%">Relit · Ellipsoid</th>
+  <th width="46%">Moving light · 1080p60</th>
 </tr>
 <tr>
-  <td colspan="2" align="center">
-    <img src="https://github.com/user-attachments/assets/4aad2eef-fbe5-47fb-9929-091dcc4f7839" width="100%" alt="Footwear 02 turntable. Original SH on the left, fixed point light on the right."><br>
-    <strong>Footwear 02</strong> · Leather and laces<br>
-    <sub><a href="docs/demo/footwear-source.gif">Original GIF</a> · <a href="docs/demo/footwear-fixed.gif">Relit GIF</a></sub>
-  </td>
-  <td align="center">
+  <td colspan="2" align="center" height="56"><strong>Footwear 02</strong> · Leather and laces</td>
+  <td rowspan="2" align="center" valign="top">
 
 https://github.com/user-attachments/assets/c607801e-2a2a-422a-9af3-00f195944537
 
@@ -39,11 +34,12 @@ https://github.com/user-attachments/assets/c607801e-2a2a-422a-9af3-00f195944537
 </tr>
 <tr>
   <td colspan="2" align="center">
-    <img src="https://github.com/user-attachments/assets/4990edee-8bc0-45bb-a837-de1cc3417727" width="100%" alt="Casual 01 turntable. Original SH on the left, fixed point light on the right."><br>
-    <strong>Casual 01</strong> · Hood and zipper<br>
-    <sub><a href="docs/demo/casual-source.gif">Original GIF</a> · <a href="docs/demo/casual-fixed.gif">Relit GIF</a></sub>
+    <img src="https://github.com/user-attachments/assets/4aad2eef-fbe5-47fb-9929-091dcc4f7839" width="100%" alt="Footwear 02 turntable. Original SH on the left, fixed point light on the right.">
   </td>
-  <td align="center">
+</tr>
+<tr>
+  <td colspan="2" align="center" height="56"><strong>Casual 01</strong> · Hood and zipper</td>
+  <td rowspan="2" align="center" valign="top">
 
 https://github.com/user-attachments/assets/724c6a05-2e86-4b2a-af7a-17296f565f3b
 
@@ -51,11 +47,12 @@ https://github.com/user-attachments/assets/724c6a05-2e86-4b2a-af7a-17296f565f3b
 </tr>
 <tr>
   <td colspan="2" align="center">
-    <img src="https://github.com/user-attachments/assets/79721319-516e-4c17-a5c0-e10f2ba0efc1" width="100%" alt="Red Panda Plush turntable. Original SH on the left, fixed point light on the right."><br>
-    <strong>Red Panda Plush</strong> · Muzzle and fur<br>
-    <sub><a href="docs/demo/red-panda-source.gif">Original GIF</a> · <a href="docs/demo/red-panda-fixed.gif">Relit GIF</a></sub>
+    <img src="https://github.com/user-attachments/assets/4990edee-8bc0-45bb-a837-de1cc3417727" width="100%" alt="Casual 01 turntable. Original SH on the left, fixed point light on the right.">
   </td>
-  <td align="center">
+</tr>
+<tr>
+  <td colspan="2" align="center" height="56"><strong>Red Panda Plush</strong> · Muzzle and fur</td>
+  <td rowspan="2" align="center" valign="top">
 
 https://github.com/user-attachments/assets/d6fc592b-112b-4a5f-9ffd-916e270f4dee
 
@@ -63,11 +60,12 @@ https://github.com/user-attachments/assets/d6fc592b-112b-4a5f-9ffd-916e270f4dee
 </tr>
 <tr>
   <td colspan="2" align="center">
-    <img src="https://github.com/user-attachments/assets/3463fc3e-1b83-4b89-ad18-00945469868a" width="100%" alt="Housefly turntable. Original SH on the left, fixed point light on the right."><br>
-    <strong>Housefly</strong> · Eye and bristles<br>
-    <sub><a href="docs/demo/housefly-source.gif">Original GIF</a> · <a href="docs/demo/housefly-fixed.gif">Relit GIF</a></sub>
+    <img src="https://github.com/user-attachments/assets/79721319-516e-4c17-a5c0-e10f2ba0efc1" width="100%" alt="Red Panda Plush turntable. Original SH on the left, fixed point light on the right.">
   </td>
-  <td align="center">
+</tr>
+<tr>
+  <td colspan="2" align="center" height="56"><strong>Housefly</strong> · Eye and bristles</td>
+  <td rowspan="2" align="center" valign="top">
 
 https://github.com/user-attachments/assets/ec83395f-e196-4d4c-b3b9-0987929267dc
 
@@ -75,14 +73,20 @@ https://github.com/user-attachments/assets/ec83395f-e196-4d4c-b3b9-0987929267dc
 </tr>
 <tr>
   <td colspan="2" align="center">
-    <img src="https://github.com/user-attachments/assets/e19291d0-0e7a-48ea-acc0-c46718e308c9" width="100%" alt="Carder Bee turntable. Original SH on the left, fixed point light on the right."><br>
-    <strong>Carder Bee</strong> · Fine hairs<br>
-    <sub><a href="docs/demo/carder-bee-source.gif">Original GIF</a> · <a href="docs/demo/carder-bee-fixed.gif">Relit GIF</a></sub>
+    <img src="https://github.com/user-attachments/assets/3463fc3e-1b83-4b89-ad18-00945469868a" width="100%" alt="Housefly turntable. Original SH on the left, fixed point light on the right.">
   </td>
-  <td align="center">
+</tr>
+<tr>
+  <td colspan="2" align="center" height="56"><strong>Carder Bee</strong> · Fine hairs</td>
+  <td rowspan="2" align="center" valign="top">
 
 https://github.com/user-attachments/assets/d8184a18-e5ce-42a7-8fbf-cd6004a4c4d7
 
+  </td>
+</tr>
+<tr>
+  <td colspan="2" align="center">
+    <img src="https://github.com/user-attachments/assets/e19291d0-0e7a-48ea-acc0-c46718e308c9" width="100%" alt="Carder Bee turntable. Original SH on the left, fixed point light on the right.">
   </td>
 </tr>
 </table>
@@ -95,20 +99,21 @@ In **Gunja 514**, the camera pans in place. Six panels illuminate the right half
 
 <table align="center">
 <tr>
-  <th width="26%">Original · SH</th>
-  <th width="26%">Relit · 6 panels</th>
-  <th width="48%">Panel sequence · 1080p60</th>
+  <th width="31%">Original · SH</th>
+  <th width="31%">Relit · 6 panels</th>
+  <th width="38%">Panel sequence · 1080p60</th>
 </tr>
 <tr>
-  <td colspan="2" align="center">
-    <img src="https://github.com/user-attachments/assets/c795a7e9-3cb4-494a-b8f5-f786e2e43b9e" width="100%" alt="Gunja 514 panorama. Original SH on the left, six ceiling panels on the right."><br>
-    <strong>Gunja 514</strong> · Camera pan<br>
-    <sub><a href="docs/demo/gunja514-source.gif">Original GIF</a> · <a href="docs/demo/gunja514-fixed.gif">Relit GIF</a></sub>
-  </td>
-  <td align="center">
+  <td colspan="2" align="center" height="56"><strong>Gunja 514</strong> · Camera pan</td>
+  <td rowspan="2" align="center" valign="top">
 
 https://github.com/user-attachments/assets/868664d6-ba81-43fe-b31c-bee321c14b2e
 
+  </td>
+</tr>
+<tr>
+  <td colspan="2" align="center">
+    <img src="https://github.com/user-attachments/assets/c795a7e9-3cb4-494a-b8f5-f786e2e43b9e" width="100%" alt="Gunja 514 panorama. Original SH on the left, six ceiling panels on the right.">
   </td>
 </tr>
 </table>
@@ -116,7 +121,7 @@ https://github.com/user-attachments/assets/868664d6-ba81-43fe-b31c-bee321c14b2e
 ## How relighting works
 
 1. **Read the Gaussians.** [asset.py](splatlab/asset.py) converts the constant SH term to RGB with `0.5 + 0.28209479 × f_dc`, clamps it and converts sRGB to linear color. This estimates base color. Shadows and highlights from the capture can remain, especially under directional lighting.
-2. **Find visible surfaces.** [renderer.py](splatlab/renderer.py) uses [gsplat](https://github.com/nerfstudio-project/gsplat) to project Gaussians and sort candidates by center depth within each tile. The [CUDA kernel](splatlab/csrc/ellipsoid.cu) intersects each camera ray with the candidates’ 3.35σ ellipsoids. At a hit $x$, the normal is proportional to $\Sigma^{-1}(x-\mu)$.
+2. **Find the surface normal for each pixel.** [renderer.py](splatlab/renderer.py) uses [gsplat](https://github.com/nerfstudio-project/gsplat) to project Gaussians and sort candidates by center depth within each tile. The [CUDA kernel](splatlab/csrc/ellipsoid.cu) intersects each camera ray with the candidates’ 3.35σ ellipsoids. At a hit $x$, the surface normal is proportional to $\Sigma^{-1}(x-\mu)$. We call shading each splat with these per-pixel normals **Ellipsoid Shading**.
 3. **Estimate shadows.** [shadows.py](splatlab/shadows.py) integrates a voxelized density field along light rays. All pixels of one Gaussian share a visibility value per light sample. [lighting.py](splatlab/lighting.py) represents each downward-facing panel with eight samples. Emission falls off with the cosine of the angle from straight down.
 4. **Shade and composite.** The kernel combines diffuse and GGX specular reflection, then composites the splats front to back using their projected alpha. All Gaussians share the same roughness (default 0.8) and dielectric F₀ (default 0.025). Ambient approximates indirect light. There is no multi-bounce transport.
 
