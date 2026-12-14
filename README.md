@@ -8,8 +8,9 @@
   <a href="#objects">Objects</a> ·
   <a href="#room">Room</a> ·
   <a href="#how-relighting-works">Method</a> ·
-  <a href="#setup">Setup</a> ·
+  <a href="#limitations">Limitations</a> ·
   <a href="#run">Run</a> ·
+  <a href="#setup">Setup</a> ·
   <a href="#optional-deformation">PhysGaussian</a> ·
   <a href="#credits">Credits</a>
 </p>
@@ -20,12 +21,12 @@ Each GIF pairs two views of the same 2-second turntable, synchronized frame by f
 
 <table align="center">
 <tr>
-  <th width="27%">Original · SH</th>
-  <th width="27%">Relit · Ellipsoid</th>
-  <th width="46%">Moving light · 1080p60</th>
+  <th width="28%">Original · SH</th>
+  <th width="28%">Relit · Ellipsoid</th>
+  <th width="44%">Moving light · 1080p60</th>
 </tr>
 <tr>
-  <td colspan="2" align="center" height="56"><strong>Footwear 02</strong> · Leather and laces</td>
+  <td colspan="2" align="center" height="42" valign="bottom"><strong>Footwear 02</strong> · Leather and laces</td>
   <td rowspan="2" align="center" valign="top">
 
 https://github.com/user-attachments/assets/c607801e-2a2a-422a-9af3-00f195944537
@@ -33,12 +34,12 @@ https://github.com/user-attachments/assets/c607801e-2a2a-422a-9af3-00f195944537
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center">
+  <td colspan="2" align="center" valign="top">
     <img src="https://github.com/user-attachments/assets/4aad2eef-fbe5-47fb-9929-091dcc4f7839" width="100%" alt="Footwear 02 turntable. Original SH on the left, fixed point light on the right.">
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center" height="56"><strong>Casual 01</strong> · Hood and zipper</td>
+  <td colspan="2" align="center" height="42" valign="bottom"><strong>Casual 01</strong> · Hood and zipper</td>
   <td rowspan="2" align="center" valign="top">
 
 https://github.com/user-attachments/assets/724c6a05-2e86-4b2a-af7a-17296f565f3b
@@ -46,12 +47,12 @@ https://github.com/user-attachments/assets/724c6a05-2e86-4b2a-af7a-17296f565f3b
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center">
+  <td colspan="2" align="center" valign="top">
     <img src="https://github.com/user-attachments/assets/4990edee-8bc0-45bb-a837-de1cc3417727" width="100%" alt="Casual 01 turntable. Original SH on the left, fixed point light on the right.">
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center" height="56"><strong>Red Panda Plush</strong> · Muzzle and fur</td>
+  <td colspan="2" align="center" height="42" valign="bottom"><strong>Red Panda Plush</strong> · Muzzle and fur</td>
   <td rowspan="2" align="center" valign="top">
 
 https://github.com/user-attachments/assets/d6fc592b-112b-4a5f-9ffd-916e270f4dee
@@ -59,12 +60,12 @@ https://github.com/user-attachments/assets/d6fc592b-112b-4a5f-9ffd-916e270f4dee
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center">
+  <td colspan="2" align="center" valign="top">
     <img src="https://github.com/user-attachments/assets/79721319-516e-4c17-a5c0-e10f2ba0efc1" width="100%" alt="Red Panda Plush turntable. Original SH on the left, fixed point light on the right.">
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center" height="56"><strong>Housefly</strong> · Eye and bristles</td>
+  <td colspan="2" align="center" height="42" valign="bottom"><strong>Housefly</strong> · Eye and bristles</td>
   <td rowspan="2" align="center" valign="top">
 
 https://github.com/user-attachments/assets/ec83395f-e196-4d4c-b3b9-0987929267dc
@@ -72,12 +73,12 @@ https://github.com/user-attachments/assets/ec83395f-e196-4d4c-b3b9-0987929267dc
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center">
+  <td colspan="2" align="center" valign="top">
     <img src="https://github.com/user-attachments/assets/3463fc3e-1b83-4b89-ad18-00945469868a" width="100%" alt="Housefly turntable. Original SH on the left, fixed point light on the right.">
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center" height="56"><strong>Carder Bee</strong> · Fine hairs</td>
+  <td colspan="2" align="center" height="42" valign="bottom"><strong>Carder Bee</strong> · Fine hairs</td>
   <td rowspan="2" align="center" valign="top">
 
 https://github.com/user-attachments/assets/d8184a18-e5ce-42a7-8fbf-cd6004a4c4d7
@@ -85,7 +86,7 @@ https://github.com/user-attachments/assets/d8184a18-e5ce-42a7-8fbf-cd6004a4c4d7
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center">
+  <td colspan="2" align="center" valign="top">
     <img src="https://github.com/user-attachments/assets/e19291d0-0e7a-48ea-acc0-c46718e308c9" width="100%" alt="Carder Bee turntable. Original SH on the left, fixed point light on the right.">
   </td>
 </tr>
@@ -99,12 +100,12 @@ In **Gunja 514**, the camera pans in place. Six panels illuminate the right half
 
 <table align="center">
 <tr>
-  <th width="31%">Original · SH</th>
-  <th width="31%">Relit · 6 panels</th>
-  <th width="38%">Panel sequence · 1080p60</th>
+  <th width="32.75%">Original · SH</th>
+  <th width="32.75%">Relit · 6 panels</th>
+  <th width="34.5%">Panel sequence · 1080p60</th>
 </tr>
 <tr>
-  <td colspan="2" align="center" height="56"><strong>Gunja 514</strong> · Camera pan</td>
+  <td colspan="2" align="center" height="42" valign="bottom"><strong>Gunja 514</strong> · Camera pan</td>
   <td rowspan="2" align="center" valign="top">
 
 https://github.com/user-attachments/assets/868664d6-ba81-43fe-b31c-bee321c14b2e
@@ -112,7 +113,7 @@ https://github.com/user-attachments/assets/868664d6-ba81-43fe-b31c-bee321c14b2e
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center">
+  <td colspan="2" align="center" valign="top">
     <img src="https://github.com/user-attachments/assets/c795a7e9-3cb4-494a-b8f5-f786e2e43b9e" width="100%" alt="Gunja 514 panorama. Original SH on the left, six ceiling panels on the right.">
   </td>
 </tr>
@@ -124,25 +125,38 @@ Each GIF starts with the same **single Gaussian**. The camera and point light st
 
 <table align="center">
 <tr>
-  <td width="33%"><img src="docs/demo/single-roughness.gif" width="100%" alt="Roughness sweeps from 0.30 to 0.80. A sharp white highlight spreads across the blue splat."></td>
-  <td width="33%"><img src="docs/demo/single-variance.gif" width="100%" alt="Horizontal variance sweeps from 0.25 to 2.25 times its initial value. The splat changes width and the highlight moves."></td>
-  <td width="33%"><img src="docs/demo/single-base-color.gif" width="100%" alt="The base color cycles through different hues. The white reflection stays in place."></td>
+  <th width="33%">Roughness</th>
+  <th width="33%">X variance (σₓ²)</th>
+  <th width="33%">Base color</th>
+</tr>
+<tr>
+  <td><img src="docs/demo/single-roughness.gif" width="100%" alt="Roughness sweeps from 0.30 to 0.80. A sharp white highlight spreads across the orange splat."></td>
+  <td><img src="docs/demo/single-variance.gif" width="100%" alt="Horizontal variance sweeps from 0.25 to 2.25 times its initial value. The splat changes width and the highlight moves."></td>
+  <td><img src="docs/demo/single-base-color.gif" width="100%" alt="The base color cycles through different hues. The white reflection stays in place."></td>
 </tr>
 <tr valign="top">
-  <td>Higher <strong>roughness</strong> makes the highlight broader and dimmer.</td>
-  <td>Increasing <strong>X variance</strong> widens the splat. Its surface normals change, shifting the highlight.</td>
-  <td>The <strong>base color</strong> tints the diffuse reflection. The specular reflection keeps the light’s color.</td>
+  <td>A rougher surface produces a broader, dimmer highlight.</td>
+  <td>A wider splat changes the surface normals and shifts the highlight.</td>
+  <td>The diffuse color changes. The specular reflection keeps the light’s color.</td>
 </tr>
 </table>
 
-<sub>Point light 6 · Ambient 0.6 · F₀ 0.025 · Peak opacity 0.94 · Initial roughness 0.35 · Initial color #1C678A (sRGB)</sub>
+<sub>Light intensity 5 · Ambient 0.5 · F₀ 0.025 · Peak opacity 0.94 · Initial roughness 0.35 · Initial color #A85211 (sRGB)</sub>
 
-1. **Read the Gaussians.** [asset.py](splatlab/asset.py) converts the constant SH term to RGB with `0.5 + 0.28209479 × f_dc`, clamps it and converts sRGB to linear color. This estimates base color. Shadows and highlights from the capture can remain, especially under directional lighting.
+1. **Read the Gaussians.** [asset.py](splatlab/asset.py) converts the constant SH term to RGB with `0.5 + 0.28209479 × f_dc`, clamps it and converts sRGB to linear color. The renderer uses this as an estimate of base color.
 2. **Find the surface normal for each pixel.** [renderer.py](splatlab/renderer.py) uses [gsplat](https://github.com/nerfstudio-project/gsplat) to project Gaussians and sort candidates by center depth within each tile. The [CUDA kernel](splatlab/csrc/ellipsoid.cu) intersects each camera ray with the candidates’ 3.35σ ellipsoids. At a hit $x$, the surface normal is proportional to $\Sigma^{-1}(x-\mu)$. We call shading each splat with these per-pixel normals **Ellipsoid Shading**.
-3. **Estimate shadows.** [shadows.py](splatlab/shadows.py) integrates a voxelized density field along light rays. All pixels of one Gaussian share a visibility value per light sample. [lighting.py](splatlab/lighting.py) represents each downward-facing panel with eight samples. Emission falls off with the cosine of the angle from straight down.
-4. **Shade and composite.** The kernel combines diffuse and GGX specular reflection, then composites the splats front to back using their projected alpha. All Gaussians share the same roughness (default 0.8) and dielectric F₀ (default 0.025). Ambient approximates indirect light. There is no multi-bounce transport.
+3. **Estimate shadows.** [shadows.py](splatlab/shadows.py) integrates a voxelized density field along light rays. It estimates visibility at each Gaussian’s center for every light sample. [lighting.py](splatlab/lighting.py) represents each downward-facing panel with eight samples. Emission falls off with the cosine of the angle from straight down.
+4. **Shade and composite.** The kernel combines diffuse and GGX specular reflection, then composites the splats front to back using their projected alpha. By default, roughness is 0.8 and dielectric reflectance at normal incidence (F₀) is 0.025.
 
 The object and room videos use custom framing, light indicators and close-ups. The CLI renders individual shots without overlays or cuts and leaves the source PLY unchanged.
+
+## Limitations
+
+- **Surface geometry.** The renderer derives normals from each ellipsoid without refining the geometry. Standard 3DGS can match the input photos even when splats do not follow the true surface. This can break a smooth highlight into bright speckles.
+- **Lighting baked into color.** There is no inverse rendering step to separate reflectance from illumination. The SH DC term can retain shadows, highlights and color casts. A shadow from the original capture may stay in place as the new light moves. Soft, even lighting from many directions works best.
+- **Shared material.** All Gaussians share one roughness value and one F₀. The renderer cannot give fabric and a glossy button different finishes in the same render.
+- **View-dependent appearance.** Relighting discards higher-order SH terms and computes a new GGX highlight. It can lose effects such as the directional sheen of fur or colored reflections on metal.
+- **Shadows and indirect light.** Visibility is shared across each splat, so a shadow edge can miss fine detail. A uniform ambient term cannot reproduce light bouncing between surfaces or color bleeding.
 
 ## Run
 
