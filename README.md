@@ -26,7 +26,7 @@ Each GIF pairs two views of the same 2-second turntable, synchronized frame by f
   <th width="44%">Moving light · 1080p60</th>
 </tr>
 <tr>
-  <td colspan="2" align="center" height="42" valign="bottom"><strong>Footwear 02</strong> · Leather and laces</td>
+  <td colspan="2" align="center" height="46" valign="bottom"><strong>Footwear 02</strong> · Leather and laces</td>
   <td rowspan="2" align="center" valign="top">
 
 https://github.com/user-attachments/assets/c607801e-2a2a-422a-9af3-00f195944537
@@ -34,12 +34,12 @@ https://github.com/user-attachments/assets/c607801e-2a2a-422a-9af3-00f195944537
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center" valign="top">
+  <td colspan="2" align="center" valign="middle">
     <img src="https://github.com/user-attachments/assets/4aad2eef-fbe5-47fb-9929-091dcc4f7839" width="100%" alt="Footwear 02 turntable. Original SH on the left, fixed point light on the right.">
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center" height="42" valign="bottom"><strong>Casual 01</strong> · Hood and zipper</td>
+  <td colspan="2" align="center" height="46" valign="bottom"><strong>Casual 01</strong> · Hood and zipper</td>
   <td rowspan="2" align="center" valign="top">
 
 https://github.com/user-attachments/assets/724c6a05-2e86-4b2a-af7a-17296f565f3b
@@ -47,12 +47,12 @@ https://github.com/user-attachments/assets/724c6a05-2e86-4b2a-af7a-17296f565f3b
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center" valign="top">
+  <td colspan="2" align="center" valign="middle">
     <img src="https://github.com/user-attachments/assets/4990edee-8bc0-45bb-a837-de1cc3417727" width="100%" alt="Casual 01 turntable. Original SH on the left, fixed point light on the right.">
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center" height="42" valign="bottom"><strong>Red Panda Plush</strong> · Muzzle and fur</td>
+  <td colspan="2" align="center" height="46" valign="bottom"><strong>Red Panda Plush</strong> · Muzzle and fur</td>
   <td rowspan="2" align="center" valign="top">
 
 https://github.com/user-attachments/assets/d6fc592b-112b-4a5f-9ffd-916e270f4dee
@@ -60,12 +60,12 @@ https://github.com/user-attachments/assets/d6fc592b-112b-4a5f-9ffd-916e270f4dee
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center" valign="top">
+  <td colspan="2" align="center" valign="middle">
     <img src="https://github.com/user-attachments/assets/79721319-516e-4c17-a5c0-e10f2ba0efc1" width="100%" alt="Red Panda Plush turntable. Original SH on the left, fixed point light on the right.">
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center" height="42" valign="bottom"><strong>Housefly</strong> · Eye and bristles</td>
+  <td colspan="2" align="center" height="46" valign="bottom"><strong>Housefly</strong> · Eye and bristles</td>
   <td rowspan="2" align="center" valign="top">
 
 https://github.com/user-attachments/assets/ec83395f-e196-4d4c-b3b9-0987929267dc
@@ -73,12 +73,12 @@ https://github.com/user-attachments/assets/ec83395f-e196-4d4c-b3b9-0987929267dc
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center" valign="top">
+  <td colspan="2" align="center" valign="middle">
     <img src="https://github.com/user-attachments/assets/3463fc3e-1b83-4b89-ad18-00945469868a" width="100%" alt="Housefly turntable. Original SH on the left, fixed point light on the right.">
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center" height="42" valign="bottom"><strong>Carder Bee</strong> · Fine hairs</td>
+  <td colspan="2" align="center" height="46" valign="bottom"><strong>Carder Bee</strong> · Fine hairs</td>
   <td rowspan="2" align="center" valign="top">
 
 https://github.com/user-attachments/assets/d8184a18-e5ce-42a7-8fbf-cd6004a4c4d7
@@ -86,7 +86,7 @@ https://github.com/user-attachments/assets/d8184a18-e5ce-42a7-8fbf-cd6004a4c4d7
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center" valign="top">
+  <td colspan="2" align="center" valign="middle">
     <img src="https://github.com/user-attachments/assets/e19291d0-0e7a-48ea-acc0-c46718e308c9" width="100%" alt="Carder Bee turntable. Original SH on the left, fixed point light on the right.">
   </td>
 </tr>
@@ -96,16 +96,16 @@ https://github.com/user-attachments/assets/d8184a18-e5ce-42a7-8fbf-cd6004a4c4d7
 
 ## Room
 
-In **Gunja 514**, the camera pans in place. Six panels illuminate the right half of the GIF. The video switches among 16 ceiling panels, with at most five on at once. The inset shows which panels are active.
+Both stills show **Gunja 514** from the same viewpoint. The relit image uses six ceiling panels. The video switches among 16 panels with at most five on at once. The inset shows which panels are active.
 
 <table align="center">
 <tr>
-  <th width="32.75%">Original · SH</th>
-  <th width="32.75%">Relit · 6 panels</th>
-  <th width="34.5%">Panel sequence · 1080p60</th>
+  <th width="28%">Original · SH</th>
+  <th width="28%">Relit · 6 panels</th>
+  <th width="44%">Panel sequence · 1080p60</th>
 </tr>
 <tr>
-  <td colspan="2" align="center" height="42" valign="bottom"><strong>Gunja 514</strong> · Camera pan</td>
+  <td colspan="2" align="center" height="46" valign="bottom"><strong>Gunja 514</strong> · Front view</td>
   <td rowspan="2" align="center" valign="top">
 
 https://github.com/user-attachments/assets/868664d6-ba81-43fe-b31c-bee321c14b2e
@@ -113,9 +113,8 @@ https://github.com/user-attachments/assets/868664d6-ba81-43fe-b31c-bee321c14b2e
   </td>
 </tr>
 <tr>
-  <td colspan="2" align="center" valign="top">
-    <img src="https://github.com/user-attachments/assets/c795a7e9-3cb4-494a-b8f5-f786e2e43b9e" width="100%" alt="Gunja 514 panorama. Original SH on the left, six ceiling panels on the right.">
-  </td>
+  <td align="center" valign="middle"><img src="docs/demo/gunja514-source.png" width="100%" alt="Gunja 514 facing the whiteboard, rendered with the original spherical harmonics."></td>
+  <td align="center" valign="middle"><img src="docs/demo/gunja514-fixed.png" width="100%" alt="The same view of Gunja 514 lit by six ceiling panels."></td>
 </tr>
 </table>
 
