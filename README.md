@@ -35,7 +35,7 @@ https://github.com/user-attachments/assets/c607801e-2a2a-422a-9af3-00f195944537
 </tr>
 <tr>
   <td colspan="2" align="center" valign="middle">
-    <img src="https://github.com/user-attachments/assets/4aad2eef-fbe5-47fb-9929-091dcc4f7839" width="100%" alt="Footwear 02 turntable. Original SH on the left, fixed point light on the right.">
+    <img src="docs/demo/footwear.gif" width="100%" alt="Footwear 02 turntable. Original SH on the left, fixed point light on the right.">
   </td>
 </tr>
 <tr>
@@ -48,7 +48,7 @@ https://github.com/user-attachments/assets/724c6a05-2e86-4b2a-af7a-17296f565f3b
 </tr>
 <tr>
   <td colspan="2" align="center" valign="middle">
-    <img src="https://github.com/user-attachments/assets/4990edee-8bc0-45bb-a837-de1cc3417727" width="100%" alt="Casual 01 turntable. Original SH on the left, fixed point light on the right.">
+    <img src="docs/demo/casual.gif" width="100%" alt="Casual 01 turntable. Original SH on the left, fixed point light on the right.">
   </td>
 </tr>
 <tr>
@@ -61,7 +61,7 @@ https://github.com/user-attachments/assets/d6fc592b-112b-4a5f-9ffd-916e270f4dee
 </tr>
 <tr>
   <td colspan="2" align="center" valign="middle">
-    <img src="https://github.com/user-attachments/assets/79721319-516e-4c17-a5c0-e10f2ba0efc1" width="100%" alt="Red Panda Plush turntable. Original SH on the left, fixed point light on the right.">
+    <img src="docs/demo/red-panda.gif" width="100%" alt="Red Panda Plush turntable. Original SH on the left, fixed point light on the right.">
   </td>
 </tr>
 <tr>
@@ -74,7 +74,7 @@ https://github.com/user-attachments/assets/ec83395f-e196-4d4c-b3b9-0987929267dc
 </tr>
 <tr>
   <td colspan="2" align="center" valign="middle">
-    <img src="https://github.com/user-attachments/assets/3463fc3e-1b83-4b89-ad18-00945469868a" width="100%" alt="Housefly turntable. Original SH on the left, fixed point light on the right.">
+    <img src="docs/demo/housefly.gif" width="100%" alt="Housefly turntable. Original SH on the left, fixed point light on the right.">
   </td>
 </tr>
 <tr>
@@ -87,12 +87,12 @@ https://github.com/user-attachments/assets/d8184a18-e5ce-42a7-8fbf-cd6004a4c4d7
 </tr>
 <tr>
   <td colspan="2" align="center" valign="middle">
-    <img src="https://github.com/user-attachments/assets/e19291d0-0e7a-48ea-acc0-c46718e308c9" width="100%" alt="Carder Bee turntable. Original SH on the left, fixed point light on the right.">
+    <img src="docs/demo/carder-bee.gif" width="100%" alt="Carder Bee turntable. Original SH on the left, fixed point light on the right.">
   </td>
 </tr>
 </table>
 
-**Turntables** use a point light 10° forward from camera left, 35° above the horizontal, with ambient 0.05. **Videos** start with the light behind the object. Each orbit takes 2.5 seconds at a fixed elevation of 0°, 35° or 70°, with ambient 0.03. Both use intensity 4.
+**Relit turntables** use a fixed point light 10° forward from camera left and 35° above the horizontal, with intensity 20 and ambient 0.3. In the **Moving light** videos, the lamp starts behind the object at intensity 4 and ambient 0.03. Each orbit takes 2.5 seconds at a fixed elevation of 0°, 35° or 70°.
 
 ## Room
 
@@ -147,7 +147,7 @@ Each GIF starts with the same **single Gaussian**. The camera and point light st
 3. **Estimate shadows.** [shadows.py](splatlab/shadows.py) integrates a voxelized density field along light rays. It estimates visibility at each Gaussian’s center for every light sample. [lighting.py](splatlab/lighting.py) represents each downward-facing panel with eight samples. Emission falls off with the cosine of the angle from straight down.
 4. **Shade and composite.** The kernel combines diffuse and GGX specular reflection, then composites the splats front to back using their projected alpha. By default, roughness is 0.8 and dielectric reflectance at normal incidence (F₀) is 0.025.
 
-The object and room videos use custom framing, light indicators and close-ups. The CLI renders individual shots without overlays or cuts and leaves the source PLY unchanged.
+The turntable command below matches the gallery’s light settings and shadow resolutions. The gallery also uses per-asset framing, 2× supersampling, a ground shadow and a shadow projection aimed at (0, 0, −0.04). Gunja 514 uses custom room bounds and makes the active fixtures glow. The CLI renders individual shots without those scene-specific adjustments, edits or overlays.
 
 ## Limitations
 
@@ -164,14 +164,14 @@ Run from the repository root with the environment below active. Replace `data/ob
 ```bash
 python -m splatlab data/object.ply outputs/still.png --longitude -80 --latitude 35 --ambient .05
 python -m splatlab data/object.ply outputs/light.mp4 --latitude 35 --seconds 2.5
-python -m splatlab data/object.ply outputs/object.mp4 --turntable
+python -m splatlab data/object.ply outputs/object.mp4 --turntable --intensity 20 --ambient 0.3 --grid 576 --shadow 448
 python -m splatlab data/object.ply outputs/panel.png --panel 0 1.5 1 1 .5
 python -m splatlab data/object.ply outputs/drop.mp4 --drop --seconds .35 --fov 28
 ```
 
 - Use a Graphdeco-style PLY with XYZ, log scales, wxyz quaternion, RGB `f_dc_*` and either `opacity` logits or `opacity_linear`. Use `--up` and `--front` to align the source. The object is centered and scaled to roughly unit extent unless you pass `--native-scale`.
 - Coordinates use +Y up, +Z toward the front camera and +X right. Angles are in degrees. Longitude 0° points to +Z and latitude 90° points up. The point light must stay outside the object. Its default radius is 2.4 and its intensity is 4 in relative units.
-- By default, an MP4 orbits the light from −180° with ambient 0.03. `--turntable` rotates the object in two seconds with a stationary camera and light at (−80°, 35°), ambient 0.05. `--panel X Y Z WIDTH DEPTH` places a downward rectangular emitter. Repeat for up to 16 panels. Each render uses one point light or one group of panels.
+- By default, an MP4 orbits the light from −180° with ambient 0.03. `--turntable` rotates the object in two seconds with a stationary camera and light at (−80°, 35°). Its defaults are intensity 4 and ambient 0.05. `--panel X Y Z WIDTH DEPTH` places a downward rectangular emitter. Repeat for up to 16 panels. Each render uses one point light or one group of panels.
 - `--normals` inspects surface normals. `--grid` and `--shadow` control density and point-light integration resolution. Reduce both before reducing output size if the volumes exhaust GPU memory.
 
 ## Optional deformation
