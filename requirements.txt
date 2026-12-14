@@ -1,0 +1,6 @@
+numpy==2.4.6
+plyfile==1.1.5
+pillow==13.0.0
+ninja==1.13.2
+packaging
+gsplat @ git+https://github.com/nerfstudio-project/gsplat.git@512d366b67073d77ca099ede742683c165dfc23b

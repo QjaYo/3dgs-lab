@@ -1,0 +1,21 @@
+# Local environments and generated files
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+*.so
+*.pyd
+*.o
+
+# Assets, scratch files and rendered outputs
+/data/
+/tmp/
+/outputs/
+*.ply
+*.splat
+*.mp4
+*.pt
+*.ckpt
