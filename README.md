@@ -17,7 +17,7 @@
 
 ## Objects
 
-Each pair of GIFs follows the same 2-second rotation. **Original** uses the learned spherical harmonics (SH). **Relit** keeps the camera and light fixed while the object turns. Play the **MP4** to see the light move around the stationary object, then inspect two close-ups.
+Each GIF pairs two views of the same 2-second turntable, synchronized frame by frame. **Original** uses the learned spherical harmonics (SH). **Relit** keeps the camera and light fixed while the object turns. Play the **MP4** to see the light move around the stationary object, then inspect two close-ups.
 
 <table align="center">
 <tr>
@@ -26,8 +26,11 @@ Each pair of GIFs follows the same 2-second rotation. **Original** uses the lear
   <th width="48%">Moving light · 1080p60</th>
 </tr>
 <tr>
-  <td align="center"><img src="docs/demo/footwear-source.gif" width="100%" alt="Footwear 02, original SH turntable"><br><strong>Footwear 02</strong></td>
-  <td align="center"><img src="docs/demo/footwear-fixed.gif" width="100%" alt="Footwear 02, turntable under a fixed point light"><br><sub>Leather and laces</sub></td>
+  <td colspan="2" align="center">
+    <img src="https://github.com/user-attachments/assets/4aad2eef-fbe5-47fb-9929-091dcc4f7839" width="100%" alt="Footwear 02 turntable. Original SH on the left, fixed point light on the right."><br>
+    <strong>Footwear 02</strong> · Leather and laces<br>
+    <sub><a href="docs/demo/footwear-source.gif">Original GIF</a> · <a href="docs/demo/footwear-fixed.gif">Relit GIF</a></sub>
+  </td>
   <td align="center">
 
 https://github.com/user-attachments/assets/c607801e-2a2a-422a-9af3-00f195944537
@@ -35,8 +38,11 @@ https://github.com/user-attachments/assets/c607801e-2a2a-422a-9af3-00f195944537
   </td>
 </tr>
 <tr>
-  <td align="center"><img src="docs/demo/casual-source.gif" width="100%" alt="Casual 01, original SH turntable"><br><strong>Casual 01</strong></td>
-  <td align="center"><img src="docs/demo/casual-fixed.gif" width="100%" alt="Casual 01, turntable under a fixed point light"><br><sub>Hood and zipper</sub></td>
+  <td colspan="2" align="center">
+    <img src="https://github.com/user-attachments/assets/4990edee-8bc0-45bb-a837-de1cc3417727" width="100%" alt="Casual 01 turntable. Original SH on the left, fixed point light on the right."><br>
+    <strong>Casual 01</strong> · Hood and zipper<br>
+    <sub><a href="docs/demo/casual-source.gif">Original GIF</a> · <a href="docs/demo/casual-fixed.gif">Relit GIF</a></sub>
+  </td>
   <td align="center">
 
 https://github.com/user-attachments/assets/724c6a05-2e86-4b2a-af7a-17296f565f3b
@@ -44,8 +50,11 @@ https://github.com/user-attachments/assets/724c6a05-2e86-4b2a-af7a-17296f565f3b
   </td>
 </tr>
 <tr>
-  <td align="center"><img src="docs/demo/stitch-source.gif" width="100%" alt="Stitch, original SH turntable"><br><strong>Stitch</strong></td>
-  <td align="center"><img src="docs/demo/stitch-fixed.gif" width="100%" alt="Stitch, turntable under a fixed point light"><br><sub>Fur around the eyes</sub></td>
+  <td colspan="2" align="center">
+    <img src="https://github.com/user-attachments/assets/e32b26e7-4434-4a70-8c81-69d5f24b3ac1" width="100%" alt="Stitch turntable. Original SH on the left, fixed point light on the right."><br>
+    <strong>Stitch</strong> · Fur around the eyes<br>
+    <sub><a href="docs/demo/stitch-source.gif">Original GIF</a> · <a href="docs/demo/stitch-fixed.gif">Relit GIF</a></sub>
+  </td>
   <td align="center">
 
 https://github.com/user-attachments/assets/e17f884c-dc22-4237-8283-55cc85534282
@@ -53,8 +62,11 @@ https://github.com/user-attachments/assets/e17f884c-dc22-4237-8283-55cc85534282
   </td>
 </tr>
 <tr>
-  <td align="center"><img src="docs/demo/red-panda-source.gif" width="100%" alt="Red Panda Plush, original SH turntable"><br><strong>Red Panda Plush</strong></td>
-  <td align="center"><img src="docs/demo/red-panda-fixed.gif" width="100%" alt="Red Panda Plush, turntable under a fixed point light"><br><sub>Muzzle and fur</sub></td>
+  <td colspan="2" align="center">
+    <img src="https://github.com/user-attachments/assets/79721319-516e-4c17-a5c0-e10f2ba0efc1" width="100%" alt="Red Panda Plush turntable. Original SH on the left, fixed point light on the right."><br>
+    <strong>Red Panda Plush</strong> · Muzzle and fur<br>
+    <sub><a href="docs/demo/red-panda-source.gif">Original GIF</a> · <a href="docs/demo/red-panda-fixed.gif">Relit GIF</a></sub>
+  </td>
   <td align="center">
 
 https://github.com/user-attachments/assets/d6fc592b-112b-4a5f-9ffd-916e270f4dee
@@ -62,8 +74,11 @@ https://github.com/user-attachments/assets/d6fc592b-112b-4a5f-9ffd-916e270f4dee
   </td>
 </tr>
 <tr>
-  <td align="center"><img src="docs/demo/housefly-source.gif" width="100%" alt="Housefly, original SH turntable"><br><strong>Housefly</strong></td>
-  <td align="center"><img src="docs/demo/housefly-fixed.gif" width="100%" alt="Housefly, turntable under a fixed point light"><br><sub>Eye and bristles</sub></td>
+  <td colspan="2" align="center">
+    <img src="https://github.com/user-attachments/assets/3463fc3e-1b83-4b89-ad18-00945469868a" width="100%" alt="Housefly turntable. Original SH on the left, fixed point light on the right."><br>
+    <strong>Housefly</strong> · Eye and bristles<br>
+    <sub><a href="docs/demo/housefly-source.gif">Original GIF</a> · <a href="docs/demo/housefly-fixed.gif">Relit GIF</a></sub>
+  </td>
   <td align="center">
 
 https://github.com/user-attachments/assets/ec83395f-e196-4d4c-b3b9-0987929267dc
@@ -71,8 +86,11 @@ https://github.com/user-attachments/assets/ec83395f-e196-4d4c-b3b9-0987929267dc
   </td>
 </tr>
 <tr>
-  <td align="center"><img src="docs/demo/carder-bee-source.gif" width="100%" alt="Carder Bee, original SH turntable"><br><strong>Carder Bee</strong></td>
-  <td align="center"><img src="docs/demo/carder-bee-fixed.gif" width="100%" alt="Carder Bee, turntable under a fixed point light"><br><sub>Fine hairs</sub></td>
+  <td colspan="2" align="center">
+    <img src="https://github.com/user-attachments/assets/e19291d0-0e7a-48ea-acc0-c46718e308c9" width="100%" alt="Carder Bee turntable. Original SH on the left, fixed point light on the right."><br>
+    <strong>Carder Bee</strong> · Fine hairs<br>
+    <sub><a href="docs/demo/carder-bee-source.gif">Original GIF</a> · <a href="docs/demo/carder-bee-fixed.gif">Relit GIF</a></sub>
+  </td>
   <td align="center">
 
 https://github.com/user-attachments/assets/d8184a18-e5ce-42a7-8fbf-cd6004a4c4d7
@@ -85,7 +103,7 @@ https://github.com/user-attachments/assets/d8184a18-e5ce-42a7-8fbf-cd6004a4c4d7
 
 ## Room
 
-In **Gunja 514**, the camera pans in place. Six panels illuminate the second panorama. The video switches among 16 ceiling panels, with at most five on at once. The inset shows which panels are active.
+In **Gunja 514**, the camera pans in place. Six panels illuminate the right half of the GIF. The video switches among 16 ceiling panels, with at most five on at once. The inset shows which panels are active.
 
 <table align="center">
 <tr>
@@ -94,8 +112,11 @@ In **Gunja 514**, the camera pans in place. Six panels illuminate the second pan
   <th width="48%">Panel sequence · 1080p60</th>
 </tr>
 <tr>
-  <td align="center"><img src="docs/demo/gunja514-source.gif" width="100%" alt="Gunja 514, original SH panorama"><br><strong>Gunja 514</strong></td>
-  <td align="center"><img src="docs/demo/gunja514-fixed.gif" width="100%" alt="Gunja 514, panorama with six ceiling panels on"><br><sub>Six lights on</sub></td>
+  <td colspan="2" align="center">
+    <img src="https://github.com/user-attachments/assets/c795a7e9-3cb4-494a-b8f5-f786e2e43b9e" width="100%" alt="Gunja 514 panorama. Original SH on the left, six ceiling panels on the right."><br>
+    <strong>Gunja 514</strong> · Camera pan<br>
+    <sub><a href="docs/demo/gunja514-source.gif">Original GIF</a> · <a href="docs/demo/gunja514-fixed.gif">Relit GIF</a></sub>
+  </td>
   <td align="center">
 
 https://github.com/user-attachments/assets/868664d6-ba81-43fe-b31c-bee321c14b2e
