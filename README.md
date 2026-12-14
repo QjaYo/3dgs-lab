@@ -5,8 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="#objects">Objects</a> ·
-  <a href="#room">Room</a> ·
+  <a href="#relighting-demos">Relighting Demos</a> ·
   <a href="#how-relighting-works">Method</a> ·
   <a href="#limitations">Limitations</a> ·
   <a href="#run">Run</a> ·
@@ -15,9 +14,11 @@
   <a href="#credits">Credits</a>
 </p>
 
-## Objects
+## Relighting Demos
 
-Each GIF pairs two views of the same 2-second turntable, synchronized frame by frame. **Original** uses the learned spherical harmonics (SH). **Relit** keeps the camera and light fixed while the object turns. Play the **MP4** to see the light move around the stationary object, then inspect two close-ups.
+### Objects
+
+Compare the original and relit turntables. In the video, the light moves around the stationary object.
 
 <table align="center">
 <tr>
@@ -92,11 +93,9 @@ https://github.com/user-attachments/assets/d8184a18-e5ce-42a7-8fbf-cd6004a4c4d7
 </tr>
 </table>
 
-**Relit turntables** use a fixed point light 10° forward from camera left and 35° above the horizontal, with intensity 20 and ambient 0.3. In the **Moving light** videos, the lamp starts behind the object at intensity 4 and ambient 0.03. Each orbit takes 2.5 seconds at a fixed elevation of 0°, 35° or 70°.
+### Room
 
-## Room
-
-Both stills show **Gunja 514** from the same viewpoint. The relit image uses six ceiling panels. The video switches among 16 panels with at most five on at once. The inset shows which panels are active.
+Compare the original view with the six-panel render. The inset shows which ceiling lights are on.
 
 <table align="center">
 <tr>
