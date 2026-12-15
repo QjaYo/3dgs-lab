@@ -12,102 +12,102 @@
 
 ### 1. Demo
 
-#### Objects
+  - #### Objects
 
-<table align="center">
-<tr>
-  <th width="28%">Original · SH</th>
-  <th width="28%">Relit · Ellipsoid</th>
-  <th width="44%">Moving light · 1080p60</th>
-</tr>
-<tr>
-  <td colspan="2" align="center" height="46" valign="bottom"><strong>Footwear 02</strong> · Leather and laces</td>
-  <td rowspan="2" align="center" valign="top">
+    <table align="center">
+    <tr>
+      <th width="28%">Original · SH</th>
+      <th width="28%">Relit · Ellipsoid</th>
+      <th width="44%">Moving light · 1080p60</th>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" height="46" valign="bottom"><strong>Footwear 02</strong> · Leather and laces</td>
+      <td rowspan="2" align="center" valign="top">
 
-https://github.com/user-attachments/assets/c607801e-2a2a-422a-9af3-00f195944537
+    https://github.com/user-attachments/assets/c607801e-2a2a-422a-9af3-00f195944537
 
-  </td>
-</tr>
-<tr>
-  <td colspan="2" align="center" valign="middle">
-    <img src="docs/demo/footwear.gif" width="100%" alt="Footwear 02 turntable. Original SH on the left, fixed point light on the right.">
-  </td>
-</tr>
-<tr>
-  <td colspan="2" align="center" height="46" valign="bottom"><strong>Casual 01</strong> · Hood and zipper</td>
-  <td rowspan="2" align="center" valign="top">
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" valign="middle">
+        <img src="docs/demo/footwear.gif" width="100%" alt="Footwear 02 turntable. Original SH on the left, fixed point light on the right.">
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" height="46" valign="bottom"><strong>Casual 01</strong> · Hood and zipper</td>
+      <td rowspan="2" align="center" valign="top">
 
-https://github.com/user-attachments/assets/724c6a05-2e86-4b2a-af7a-17296f565f3b
+    https://github.com/user-attachments/assets/724c6a05-2e86-4b2a-af7a-17296f565f3b
 
-  </td>
-</tr>
-<tr>
-  <td colspan="2" align="center" valign="middle">
-    <img src="docs/demo/casual.gif" width="100%" alt="Casual 01 turntable. Original SH on the left, fixed point light on the right.">
-  </td>
-</tr>
-<tr>
-  <td colspan="2" align="center" height="46" valign="bottom"><strong>Red Panda Plush</strong> · Muzzle and fur</td>
-  <td rowspan="2" align="center" valign="top">
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" valign="middle">
+        <img src="docs/demo/casual.gif" width="100%" alt="Casual 01 turntable. Original SH on the left, fixed point light on the right.">
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" height="46" valign="bottom"><strong>Red Panda Plush</strong> · Muzzle and fur</td>
+      <td rowspan="2" align="center" valign="top">
 
-https://github.com/user-attachments/assets/d6fc592b-112b-4a5f-9ffd-916e270f4dee
+    https://github.com/user-attachments/assets/d6fc592b-112b-4a5f-9ffd-916e270f4dee
 
-  </td>
-</tr>
-<tr>
-  <td colspan="2" align="center" valign="middle">
-    <img src="docs/demo/red-panda.gif" width="100%" alt="Red Panda Plush turntable. Original SH on the left, fixed point light on the right.">
-  </td>
-</tr>
-<tr>
-  <td colspan="2" align="center" height="46" valign="bottom"><strong>Housefly</strong> · Eye and bristles</td>
-  <td rowspan="2" align="center" valign="top">
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" valign="middle">
+        <img src="docs/demo/red-panda.gif" width="100%" alt="Red Panda Plush turntable. Original SH on the left, fixed point light on the right.">
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" height="46" valign="bottom"><strong>Housefly</strong> · Eye and bristles</td>
+      <td rowspan="2" align="center" valign="top">
 
-https://github.com/user-attachments/assets/ec83395f-e196-4d4c-b3b9-0987929267dc
+    https://github.com/user-attachments/assets/ec83395f-e196-4d4c-b3b9-0987929267dc
 
-  </td>
-</tr>
-<tr>
-  <td colspan="2" align="center" valign="middle">
-    <img src="docs/demo/housefly.gif" width="100%" alt="Housefly turntable. Original SH on the left, fixed point light on the right.">
-  </td>
-</tr>
-<tr>
-  <td colspan="2" align="center" height="46" valign="bottom"><strong>Carder Bee</strong> · Fine hairs</td>
-  <td rowspan="2" align="center" valign="top">
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" valign="middle">
+        <img src="docs/demo/housefly.gif" width="100%" alt="Housefly turntable. Original SH on the left, fixed point light on the right.">
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" height="46" valign="bottom"><strong>Carder Bee</strong> · Fine hairs</td>
+      <td rowspan="2" align="center" valign="top">
 
-https://github.com/user-attachments/assets/d8184a18-e5ce-42a7-8fbf-cd6004a4c4d7
+    https://github.com/user-attachments/assets/d8184a18-e5ce-42a7-8fbf-cd6004a4c4d7
 
-  </td>
-</tr>
-<tr>
-  <td colspan="2" align="center" valign="middle">
-    <img src="docs/demo/carder-bee.gif" width="100%" alt="Carder Bee turntable. Original SH on the left, fixed point light on the right.">
-  </td>
-</tr>
-</table>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" valign="middle">
+        <img src="docs/demo/carder-bee.gif" width="100%" alt="Carder Bee turntable. Original SH on the left, fixed point light on the right.">
+      </td>
+    </tr>
+    </table>
 
-#### Room
+  - #### Room
 
-<table align="center">
-<tr>
-  <th width="28%">Original · SH</th>
-  <th width="28%">Relit · 6 panels</th>
-  <th width="44%">Panel sequence · 1080p60</th>
-</tr>
-<tr>
-  <td colspan="2" align="center" height="46" valign="bottom"><strong>Gunja 514</strong> · Front view</td>
-  <td rowspan="2" align="center" valign="top">
+    <table align="center">
+    <tr>
+      <th width="28%">Original · SH</th>
+      <th width="28%">Relit · 6 panels</th>
+      <th width="44%">Panel sequence · 1080p60</th>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" height="46" valign="bottom"><strong>Gunja 514</strong> · Front view</td>
+      <td rowspan="2" align="center" valign="top">
 
-https://github.com/user-attachments/assets/868664d6-ba81-43fe-b31c-bee321c14b2e
+    https://github.com/user-attachments/assets/868664d6-ba81-43fe-b31c-bee321c14b2e
 
-  </td>
-</tr>
-<tr>
-  <td align="center" valign="middle"><img src="docs/demo/gunja514-source.png" width="100%" alt="Gunja 514 facing the whiteboard, rendered with the original spherical harmonics."></td>
-  <td align="center" valign="middle"><img src="docs/demo/gunja514-fixed.png" width="100%" alt="The same view of Gunja 514 lit by six ceiling panels."></td>
-</tr>
-</table>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle"><img src="docs/demo/gunja514-source.png" width="100%" alt="Gunja 514 facing the whiteboard, rendered with the original spherical harmonics."></td>
+      <td align="center" valign="middle"><img src="docs/demo/gunja514-fixed.png" width="100%" alt="The same view of Gunja 514 lit by six ceiling panels."></td>
+    </tr>
+    </table>
 
 ### 2. How Relighting Works
 
