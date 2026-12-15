@@ -111,9 +111,11 @@
 
 2. ### How Relighting Works
 
-   1. **Estimate base color** from the pretrained splats’ spherical harmonics.
-   2. **Find surface normals** by treating each Gaussian as an ellipsoid and intersecting it with camera rays. These normals let the renderer recompute diffuse and specular lighting.
-   3. **Estimate shadows** from the density between each light and Gaussian, then composite the relit splats.
+   **(1) Estimate base color** from the pretrained splats’ spherical harmonics.
+
+   **(2) Find surface normals** by treating each Gaussian as an ellipsoid and intersecting it with camera rays. These normals let the renderer recompute diffuse and specular lighting.
+
+   **(3) Estimate shadows** from the density between each light and Gaussian, then composite the relit splats.
 
    The examples below keep the camera and light fixed and change one property of a single Gaussian at a time.
 
