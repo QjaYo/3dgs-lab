@@ -20,7 +20,7 @@
       <th width="44%">Moving light · 1080p60</th>
     </tr>
     <tr>
-      <td colspan="2" align="center" height="46" valign="bottom"><strong>Footwear 02</strong> · Leather and laces</td>
+      <td colspan="2" align="center" height="46" valign="bottom"><strong>Footwear</strong></td>
       <td rowspan="2" align="center" valign="top">
 
     https://github.com/user-attachments/assets/c607801e-2a2a-422a-9af3-00f195944537
@@ -33,7 +33,7 @@
       </td>
     </tr>
     <tr>
-      <td colspan="2" align="center" height="46" valign="bottom"><strong>Casual 01</strong> · Hood and zipper</td>
+      <td colspan="2" align="center" height="46" valign="bottom"><strong>Casual</strong></td>
       <td rowspan="2" align="center" valign="top">
 
     https://github.com/user-attachments/assets/724c6a05-2e86-4b2a-af7a-17296f565f3b
@@ -46,7 +46,7 @@
       </td>
     </tr>
     <tr>
-      <td colspan="2" align="center" height="46" valign="bottom"><strong>Red Panda Plush</strong> · Muzzle and fur</td>
+      <td colspan="2" align="center" height="46" valign="bottom"><strong>Red Panda</strong></td>
       <td rowspan="2" align="center" valign="top">
 
     https://github.com/user-attachments/assets/d6fc592b-112b-4a5f-9ffd-916e270f4dee
@@ -59,7 +59,7 @@
       </td>
     </tr>
     <tr>
-      <td colspan="2" align="center" height="46" valign="bottom"><strong>Housefly</strong> · Eye and bristles</td>
+      <td colspan="2" align="center" height="46" valign="bottom"><strong>Housefly</strong></td>
       <td rowspan="2" align="center" valign="top">
 
     https://github.com/user-attachments/assets/ec83395f-e196-4d4c-b3b9-0987929267dc
@@ -72,7 +72,7 @@
       </td>
     </tr>
     <tr>
-      <td colspan="2" align="center" height="46" valign="bottom"><strong>Carder Bee</strong> · Fine hairs</td>
+      <td colspan="2" align="center" height="46" valign="bottom"><strong>Carder Bee</strong></td>
       <td rowspan="2" align="center" valign="top">
 
     https://github.com/user-attachments/assets/d8184a18-e5ce-42a7-8fbf-cd6004a4c4d7
@@ -95,7 +95,7 @@
       <th width="44%">Panel sequence · 1080p60</th>
     </tr>
     <tr>
-      <td colspan="2" align="center" height="46" valign="bottom"><strong>Gunja 514</strong> · Front view</td>
+      <td colspan="2" align="center" height="46" valign="bottom"><strong>Gunja 514</strong></td>
       <td rowspan="2" align="center" valign="top">
 
     https://github.com/user-attachments/assets/868664d6-ba81-43fe-b31c-bee321c14b2e
@@ -110,11 +110,17 @@
 
 ### 2. How Relighting Works
 
-**(1) Estimate base color** from the constant (DC) term of each Gaussian’s spherical harmonics (SH).
+<dl>
+  <dd>
 
-**(2) Compute lighting** where a camera ray hits the Gaussian’s ellipsoid. The surface normal at that point determines the diffuse and specular response.
+  **(1) Estimate base color** from the constant (DC) term of each Gaussian’s spherical harmonics (SH).
 
-**(3) Estimate shadows** from the density between each light and each Gaussian, then blend the shaded splats into the image.
+  **(2) Compute lighting** where a camera ray hits the Gaussian’s ellipsoid. The surface normal at that point determines the diffuse and specular response.
+
+  **(3) Estimate shadows** from the density between each light and each Gaussian, then blend the shaded splats into the image.
+
+  </dd>
+</dl>
 
 <table align="center">
 <tr>
@@ -157,7 +163,7 @@ The orange dot marks the grip. Compare how the objects bend while held and rebou
 </tr>
 <tr>
   <td align="center">
-    <strong>Footwear 02</strong><br>
+    <strong>Footwear</strong><br>
     <sub>1,000,000 splats · 185 kPa</sub>
   </td>
   <td align="center">
@@ -192,9 +198,17 @@ https://github.com/user-attachments/assets/d8fed28a-49a9-4b86-9e76-85b764de404c
 
 ### 2. How Simulation Works
 
-1. **Assign a material point** to each Gaussian. Each object has a single Young’s modulus, shown in kPa. Higher values make the material stiffer.
-2. **Update the motion** with the material point method (MPM) in [PhysGaussian](https://github.com/XPandora/PhysGaussian). A local pull moves the gripped points. Elastic forces, gravity and contact determine how the object responds.
-3. **Deform each Gaussian** using its material point’s new position and local deformation. The renderer updates lighting and shadows for the reshaped ellipsoids.
+<dl>
+  <dd>
+
+  **(1) Assign a material point** to each Gaussian. Each object has a single Young’s modulus, shown in kPa. Higher values make the material stiffer.
+
+  **(2) Update the motion** with the material point method (MPM) in [PhysGaussian](https://github.com/XPandora/PhysGaussian). A local pull moves the gripped points. Elastic forces, gravity and contact determine how the object responds.
+
+  **(3) Deform each Gaussian** using its material point’s new position and local deformation. The renderer updates lighting and shadows for the reshaped ellipsoids.
+
+  </dd>
+</dl>
 
 <details>
   <summary>Limitations</summary>
