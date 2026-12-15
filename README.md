@@ -117,8 +117,6 @@
 
    **(3) Estimate shadows** from the density between each light and Gaussian, then composite the relit splats.
 
-   The examples below keep the camera and light fixed and change one property of a single Gaussian at a time.
-
    <table align="center">
    <tr>
      <th width="33%">Roughness</th>
