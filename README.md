@@ -16,6 +16,8 @@
 
 ## Relighting Demos
 
+[Watch all six videos (1080p60)](https://github.com/QjaYo/3dgs-lab/issues/1)
+
 ### Objects
 
 Compare the original and relit turntables. In the video, the light moves around the stationary object.
