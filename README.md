@@ -1,24 +1,14 @@
-<h1 align="center">3DGS Lab</h1>
+<h1 align="center">3D Gaussian Splatting Relighting &amp; Simulation</h1>
 
 <p align="center">
   Relight pretrained 3D Gaussian splats directly from a PLY using Ellipsoid Shading, without retraining.
 </p>
 
-<p align="center">
-  <a href="#relighting-demos">Relighting Demos</a> ·
-  <a href="#how-relighting-works">Method</a> ·
-  <a href="#limitations">Limitations</a> ·
-  <a href="#run">Run</a> ·
-  <a href="#setup">Setup</a> ·
-  <a href="#optional-deformation">PhysGaussian</a> ·
-  <a href="#credits">Credits</a>
-</p>
+## Relighting
 
-## Relighting Demos
+### Demos
 
-[Watch all six videos (1080p60)](https://github.com/QjaYo/3dgs-lab/issues/1)
-
-### Objects
+#### Objects
 
 Compare the original and relit turntables. In the video, the light moves around the stationary object.
 
@@ -95,7 +85,7 @@ https://github.com/user-attachments/assets/d8184a18-e5ce-42a7-8fbf-cd6004a4c4d7
 </tr>
 </table>
 
-### Room
+#### Room
 
 Compare the original view with the six-panel render. The inset shows which ceiling lights are on.
 
@@ -119,7 +109,7 @@ https://github.com/user-attachments/assets/868664d6-ba81-43fe-b31c-bee321c14b2e
 </tr>
 </table>
 
-## How relighting works
+### How Relighting Works
 
 Each GIF starts with the same **single Gaussian**. The camera and point light stay fixed while one parameter changes.
 
@@ -144,19 +134,25 @@ Each GIF starts with the same **single Gaussian**. The camera and point light st
 <sub>Light intensity 5 · Ambient 0.5 · F₀ 0.025 · Peak opacity 0.94 · Initial roughness 0.35 · Initial color #A85211 (sRGB)</sub>
 
 1. **Read the Gaussians.** [asset.py](splatlab/asset.py) converts the constant SH term to RGB with `0.5 + 0.28209479 × f_dc`, clamps it and converts sRGB to linear color. The renderer uses this as an estimate of base color.
-2. **Find the surface normal for each pixel.** [renderer.py](splatlab/renderer.py) uses [gsplat](https://github.com/nerfstudio-project/gsplat) to project Gaussians and sort candidates by center depth within each tile. The [CUDA kernel](splatlab/csrc/ellipsoid.cu) intersects each camera ray with the candidates’ 3.35σ ellipsoids. At a hit $x$, the surface normal is proportional to $\Sigma^{-1}(x-\mu)$. We call shading each splat with these per-pixel normals **Ellipsoid Shading**.
+2. **Find the surface normal for each pixel.** [renderer.py](splatlab/renderer.py) uses [gsplat](https://github.com/nerfstudio-project/gsplat) to project Gaussians and sort candidates by center depth within each tile. The [CUDA kernel](splatlab/csrc/ellipsoid.cu) intersects each camera ray with the candidates’ 3.35σ ellipsoids. At a hit $x$, the surface normal is proportional to $\Sigma^{-1}(x-\mu)$. Shading each splat with these per-pixel normals is called **Ellipsoid Shading**.
 3. **Estimate shadows.** [shadows.py](splatlab/shadows.py) integrates a voxelized density field along light rays. It estimates visibility at each Gaussian’s center for every light sample. [lighting.py](splatlab/lighting.py) represents each downward-facing panel with eight samples. Emission falls off with the cosine of the angle from straight down.
 4. **Shade and composite.** The kernel combines diffuse and GGX specular reflection, then composites the splats front to back using their projected alpha. By default, roughness is 0.8 and dielectric reflectance at normal incidence (F₀) is 0.025.
 
 The turntable command below matches the gallery’s light settings and shadow resolutions. The gallery also uses per-asset framing, 2× supersampling, a ground shadow and a shadow projection aimed at (0, 0, −0.04). Gunja 514 uses custom room bounds and makes the active fixtures glow. The CLI renders individual shots without those scene-specific adjustments, edits or overlays.
 
-## Limitations
+#### Limitations
 
 - **Surface geometry.** The renderer derives normals from each ellipsoid without refining the geometry. Standard 3DGS can match the input photos even when splats do not follow the true surface. This can break a smooth highlight into bright speckles.
 - **Lighting baked into color.** There is no inverse rendering step to separate reflectance from illumination. The SH DC term can retain shadows, highlights and color casts. A shadow from the original capture may stay in place as the new light moves. Soft, even lighting from many directions works best.
 - **Shared material.** All Gaussians share one roughness value and one F₀. The renderer cannot give fabric and a glossy button different finishes in the same render.
 - **View-dependent appearance.** Relighting discards higher-order SH terms and computes a new GGX highlight. It can lose effects such as the directional sheen of fur or colored reflections on metal.
 - **Shadows and indirect light.** Visibility is shared across each splat, so a shadow edge can miss fine detail. A uniform ambient term cannot reproduce light bouncing between surfaces or color bleeding.
+
+## Simulation
+
+### Demo
+
+### How Simulation Works
 
 ## Run
 
@@ -174,10 +170,6 @@ python -m splatlab data/object.ply outputs/drop.mp4 --drop --seconds .35 --fov 2
 - Coordinates use +Y up, +Z toward the front camera and +X right. Angles are in degrees. Longitude 0° points to +Z and latitude 90° points up. The point light must stay outside the object. Its default radius is 2.4 and its intensity is 4 in relative units.
 - By default, an MP4 orbits the light from −180° with ambient 0.03. `--turntable` rotates the object in two seconds with a stationary camera and light at (−80°, 35°). Its defaults are intensity 4 and ambient 0.05. `--panel X Y Z WIDTH DEPTH` places a downward rectangular emitter. Repeat for up to 16 panels. Each render uses one point light or one group of panels.
 - `--normals` inspects surface normals. `--grid` and `--shadow` control density and point-light integration resolution. Reduce both before reducing output size if the volumes exhaust GPU memory.
-
-## Optional deformation
-
-[physics.py](splatlab/physics.py) maps each Gaussian to one particle in the [PhysGaussian](https://github.com/XPandora/PhysGaussian) material point method (MPM) solver. A single elastic material falls onto a slip plane. The solver advances particle positions and deformation gradients $F$. The renderer updates shape using $\Sigma' = F\Sigma F^\top$, retains color and opacity, and rebuilds visibility each frame. Physics uses normalized simulation units. Sparse or hollow scans can deform poorly because the example does no interior filling.
 
 ## Setup
 
@@ -204,7 +196,7 @@ The tests generate their own particles. They check projection and shading, volum
 
 ## Credits
 
-The linked scans are from the SuperSplat downloadable collection. We changed the camera paths and lighting for these renders. The Red Panda Plush adaptations retain the [CC BY-NC-SA 4.0][byncsa] license. Source PLY files are not distributed here.
+The linked scans are from the SuperSplat downloadable collection. These renders use modified camera paths and lighting. The Red Panda Plush adaptations retain the [CC BY-NC-SA 4.0][byncsa] license. Source PLY files are not distributed here.
 
 | Scan | Creator | License |
 | :--- | :--- | :--- |
