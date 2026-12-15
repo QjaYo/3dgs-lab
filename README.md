@@ -12,7 +12,7 @@
 
 ### 1. Demos
 
-#### • Objects
+- #### Objects
 
 <table align="center">
 <tr>
@@ -87,7 +87,7 @@ https://github.com/user-attachments/assets/d8184a18-e5ce-42a7-8fbf-cd6004a4c4d7
 </tr>
 </table>
 
-#### • Room
+- #### Room
 
 <table align="center">
 <tr>
