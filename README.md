@@ -14,8 +14,6 @@
 
 #### Objects
 
-The turntables compare the original and relit results. The video shows a moving light around a stationary object.
-
 <table align="center">
 <tr>
   <th width="28%">Original · SH</th>
@@ -34,17 +32,6 @@ https://github.com/user-attachments/assets/c607801e-2a2a-422a-9af3-00f195944537
   <td colspan="2" align="center" valign="middle">
     <img src="docs/demo/footwear.gif" width="100%" alt="Footwear 02 turntable. Original SH on the left, fixed point light on the right.">
   </td>
-</tr>
-</table>
-
-<details>
-  <summary>More object demos</summary>
-
-<table align="center">
-<tr>
-  <th width="28%">Original · SH</th>
-  <th width="28%">Relit · Ellipsoid</th>
-  <th width="44%">Moving light · 1080p60</th>
 </tr>
 <tr>
   <td colspan="2" align="center" height="46" valign="bottom"><strong>Casual 01</strong> · Hood and zipper</td>
@@ -100,11 +87,7 @@ https://github.com/user-attachments/assets/d8184a18-e5ce-42a7-8fbf-cd6004a4c4d7
 </tr>
 </table>
 
-</details>
-
 #### Room
-
-Compare the original view with the six-panel render. The inset shows which ceiling lights are on.
 
 <table align="center">
 <tr>
@@ -128,14 +111,11 @@ https://github.com/user-attachments/assets/868664d6-ba81-43fe-b31c-bee321c14b2e
 
 ### How Relighting Works
 
-1. **Estimate base color** from the pretrained splats’ constant spherical harmonics term.
-2. **Compute surface normals** by intersecting camera rays with Gaussian ellipsoids. This is the basis for Ellipsoid Shading.
-3. **Render under new lighting** using density-based shadows, diffuse and GGX specular reflection, and front-to-back compositing.
+1. **Estimate base color** from the pretrained splats’ spherical harmonics.
+2. **Find surface normals** by treating each Gaussian as an ellipsoid and intersecting it with camera rays. These normals let the renderer recompute diffuse and specular lighting.
+3. **Estimate shadows** from the density between each light and Gaussian, then composite the relit splats.
 
-<details>
-  <summary>Single-Gaussian demos and implementation details</summary>
-
-Each GIF starts with the same **single Gaussian**. The camera and point light stay fixed while one parameter changes.
+The examples below keep the camera and light fixed and change one property of a single Gaussian at a time.
 
 <table align="center">
 <tr>
@@ -155,25 +135,13 @@ Each GIF starts with the same **single Gaussian**. The camera and point light st
 </tr>
 </table>
 
-<sub>Light intensity 5 · Ambient 0.5 · F₀ 0.025 · Peak opacity 0.94 · Initial roughness 0.35 · Initial color #A85211 (sRGB)</sub>
-
-1. **Read the Gaussians.** [asset.py](splatlab/asset.py) converts the constant SH term to RGB with `0.5 + 0.28209479 × f_dc`, clamps it and converts sRGB to linear color. The renderer uses this as an estimate of base color.
-2. **Find the surface normal for each pixel.** [renderer.py](splatlab/renderer.py) uses [gsplat](https://github.com/nerfstudio-project/gsplat) to project Gaussians and sort candidates by center depth within each tile. The [CUDA kernel](splatlab/csrc/ellipsoid.cu) intersects each camera ray with the candidates’ 3.35σ ellipsoids. At a hit $x$, the surface normal is proportional to $\Sigma^{-1}(x-\mu)$. Shading each splat with these per-pixel normals is called **Ellipsoid Shading**.
-3. **Estimate shadows.** [shadows.py](splatlab/shadows.py) integrates a voxelized density field along light rays. It estimates visibility at each Gaussian’s center for every light sample. [lighting.py](splatlab/lighting.py) represents each downward-facing panel with eight samples. Emission falls off with the cosine of the angle from straight down.
-4. **Shade and composite.** The kernel combines diffuse and GGX specular reflection, then composites the splats front to back using their projected alpha. By default, roughness is 0.8 and dielectric reflectance at normal incidence (F₀) is 0.025.
-
-The turntable command below matches the gallery’s light settings and shadow resolutions. The gallery also uses per-asset framing, 2× supersampling, a ground shadow and a shadow projection aimed at (0, 0, −0.04). Gunja 514 uses custom room bounds and makes the active fixtures glow. The CLI renders individual shots without those scene-specific adjustments, edits or overlays.
-
-</details>
-
 <details>
   <summary>Limitations</summary>
 
 - **Surface geometry.** The renderer derives normals from each ellipsoid without refining the geometry. Standard 3DGS can match the input photos even when splats do not follow the true surface. This can break a smooth highlight into bright speckles.
 - **Lighting baked into color.** There is no inverse rendering step to separate reflectance from illumination. The SH DC term can retain shadows, highlights and color casts. A shadow from the original capture may stay in place as the new light moves. Soft, even lighting from many directions works best.
 - **Shared material.** All Gaussians share one roughness value and one F₀. The renderer cannot give fabric and a glossy button different finishes in the same render.
-- **View-dependent appearance.** Relighting discards higher-order SH terms and computes a new GGX highlight. It can lose effects such as the directional sheen of fur or colored reflections on metal.
-- **Shadows and indirect light.** Visibility is shared across each splat, so a shadow edge can miss fine detail. A uniform ambient term cannot reproduce light bouncing between surfaces or color bleeding.
+- **Shadow boundaries.** Each splat uses a shadow estimate taken at its center. If a large splat crosses a shadow boundary, that single estimate can blur the edge or put it in the wrong place. A uniform ambient term also leaves out bounced light and color bleeding.
 
 </details>
 
