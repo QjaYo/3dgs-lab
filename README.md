@@ -168,6 +168,53 @@ The linked scans are from the SuperSplat downloadable collection. These renders 
 
 ### Demo
 
+[PhysGaussian](https://github.com/XPandora/PhysGaussian) simulates one material point per Gaussian. The orange dot marks the grip. Watch how each object moves under gravity after release.
+
+<table align="center">
+<tr>
+  <th width="36%">Grab and release</th>
+  <th width="64%">Simulation · 1080p30 · 0.25×</th>
+</tr>
+<tr>
+  <td align="center">
+    <strong><a href="https://github.com/user-attachments/assets/f08fd2a1-1b90-40a7-b3f0-cae86538df4f">Footwear 02 ↗</a></strong><br>
+    <sub>1,000,000 splats · 185 kPa</sub><br><br>
+    Watch the collar flex as the sole tilts.
+  </td>
+  <td align="center">
+
+https://github.com/user-attachments/assets/f08fd2a1-1b90-40a7-b3f0-cae86538df4f
+
+  </td>
+</tr>
+<tr>
+  <td align="center">
+    <strong><a href="https://github.com/user-attachments/assets/64974e77-9fe8-42be-b2ea-a99a3ad1e571">Housefly ↗</a></strong><br>
+    <sub>1,948,410 splats · 240 kPa</sub><br><br>
+    Compare pulls on the body, wing (4.9 s) and front leg (10.0 s).
+  </td>
+  <td align="center">
+
+https://github.com/user-attachments/assets/64974e77-9fe8-42be-b2ea-a99a3ad1e571
+
+  </td>
+</tr>
+<tr>
+  <td align="center">
+    <strong><a href="https://github.com/user-attachments/assets/d8fed28a-49a9-4b86-9e76-85b764de404c">Carder Bee ↗</a></strong><br>
+    <sub>3,992,326 splats · 34 kPa</sub><br><br>
+    Watch the bee swing from its wing (5.2 s) and flip when lifted by a leg (10.5 s).
+  </td>
+  <td align="center">
+
+https://github.com/user-attachments/assets/d8fed28a-49a9-4b86-9e76-85b764de404c
+
+  </td>
+</tr>
+</table>
+
+<sub>Each clip uses a single Young’s modulus chosen for the demo. Select an object name to open its MP4.</sub>
+
 ### How Simulation Works
 
 ## Run
