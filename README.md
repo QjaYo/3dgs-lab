@@ -10,9 +10,9 @@
 
 ## Relighting
 
-### Demos
+### 1. Demos
 
-#### Objects
+#### • Objects
 
 <table align="center">
 <tr>
@@ -87,7 +87,7 @@ https://github.com/user-attachments/assets/d8184a18-e5ce-42a7-8fbf-cd6004a4c4d7
 </tr>
 </table>
 
-#### Room
+#### • Room
 
 <table align="center">
 <tr>
@@ -109,7 +109,7 @@ https://github.com/user-attachments/assets/868664d6-ba81-43fe-b31c-bee321c14b2e
 </tr>
 </table>
 
-### How Relighting Works
+### 2. How Relighting Works
 
 1. **Estimate base color** from the pretrained splats’ spherical harmonics.
 2. **Find surface normals** by treating each Gaussian as an ellipsoid and intersecting it with camera rays. These normals let the renderer recompute diffuse and specular lighting.
