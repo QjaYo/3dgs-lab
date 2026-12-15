@@ -1,8 +1,7 @@
 <h1 align="center">3D Gaussian Splatting Relighting &amp; Simulation</h1>
 
-<p align="center">
-  Start with a pretrained 3DGS PLY. Relight the splats with Ellipsoid Shading or deform them with PhysGaussian without retraining.
-</p>
+- **Relighting of pretrained 3DGS assets** with Ellipsoid Shading, without retraining
+- **Material Point Method (MPM) simulation** of 3DGS assets with PhysGaussian
 
 <p align="center">
   <a href="#relighting">Relighting</a> · <a href="#simulation">Simulation</a> · <a href="#run">Run</a> · <a href="#asset-credits">Asset Credits</a>
@@ -111,9 +110,11 @@
 
 ### 2. How Relighting Works
 
-1. **Estimate base color** from the constant (DC) term of each Gaussian’s spherical harmonics (SH).
-2. **Compute lighting** where a camera ray hits the Gaussian’s ellipsoid. The surface normal at that point determines the diffuse and specular response.
-3. **Estimate shadows** from the density between each light and each Gaussian, then blend the shaded splats into the image.
+**(1) Estimate base color** from the constant (DC) term of each Gaussian’s spherical harmonics (SH).
+
+**(2) Compute lighting** where a camera ray hits the Gaussian’s ellipsoid. The surface normal at that point determines the diffuse and specular response.
+
+**(3) Estimate shadows** from the density between each light and each Gaussian, then blend the shaded splats into the image.
 
 <table align="center">
 <tr>
